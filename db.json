@@ -1,0 +1,54 @@
+{
+  "employees": [
+    {
+      "employeeId": "radha001@company.com",
+      "password": "Radha@123",
+      "paidLeaves": 8
+    },
+    {
+      "employeeId": "rohit002@company.com",
+      "password": "Rohit@123",
+      "paidLeaves": 10
+    },
+    {
+      "employeeId": "sneha003@company.com",
+      "password": "Sneha@123",
+      "paidLeaves": 6
+    },
+    {
+      "employeeId": "arjun004@company.com",
+      "password": "Arjun@123",
+      "paidLeaves": 12
+    },
+    {
+      "employeeId": "meghana005@company.com",
+      "password": "Meghana@123",
+      "paidLeaves": 4
+    },
+    {
+      "employeeId": "vikram006@company.com",
+      "password": "Vikram@123",
+      "paidLeaves": 9
+    },
+    {
+      "employeeId": "kiran007@company.com",
+      "password": "Kiran@123",
+      "paidLeaves": 7
+    },
+    {
+      "employeeId": "priya008@company.com",
+      "password": "Priya@123",
+      "paidLeaves": 11
+    },
+    {
+      "employeeId": "rahul009@company.com",
+      "password": "Rahul@123",
+      "paidLeaves": 5
+    },
+    {
+      "employeeId": "swathi010@company.com",
+      "password": "Swathi@123",
+      "paidLeaves": 13
+    }
+  ]
+}
